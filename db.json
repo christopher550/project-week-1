@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Spotlight Biology Form 1-4 KCSE Revision",
+    "author": "J. N. Ngala",
+    "subject": "Biology",
+    "isbn": "9789966568521",
+    "availability": true,
+    "borrowedBy": null
+  },
+  {
+    "id": 2,
+    "title": "New Integrated Mathematics Form 1-4 KCSE",
+    "author": "KIE (Kenya Institute of Education)",
+    "subject": "Mathematics",
+    "isbn": "9780199141234",
+    "availability": true,
+    "borrowedBy": null
+  },
+  {
+    "id": 3,
+    "title": "Attainment English Form 1-4 KCSE Guide",
+    "author": "Oxford University Press",
+    "subject": "English",
+    "isbn": "9780195734567",
+    "availability": false,
+    "borrowedBy": "student1"
+  },
+  {
+    "id": 4,
+    "title": "Kiswahili Lugha na Fasihi Form 1-4",
+    "author": "Longhorn Publishers",
+    "subject": "Kiswahili",
+    "isbn": "9789966490238",
+    "availability": true,
+    "borrowedBy": null
+  },
+  {
+    "id": 5,
+    "title": "History and Government Form 1-4 KCSE Notes",
+    "author": "Jomo Kenyatta Foundation",
+    "subject": "History",
+    "isbn": "9789966412345",
+    "availability": true,
+    "borrowedBy": null
+  }
+]

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Library App - Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>School Library App</h1>
+        <nav>
+            <a href="index.html">User  Catalog</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="search-section">
+            <h2>Browse Library Catalog</h2>
+            <input type="text" id="search-input" placeholder="Search by title, author, or subject...">
+            <button onclick="searchBooks()">Search</button>
+            <button onclick="loadBooks()">Clear</button>
+        </section>
+
+        <section id="catalog">
+            <div id="books-list"></div>
+        </section>
+
+        <section id="book-details" style="display: none;">
+            <h2 id="details-title"></h2>
+            <p id="details-author"></p>
+            <p id="details-subject"></p>
+            <p id="details-isbn"></p>
+            <p id="details-description"></p>
+            <p id="details-availability"></p>
+            <input type="number" id="book-id-input" placeholder="Enter Book ID to Borrow/Reserve">
+            <button onclick="borrowBook()">Borrow/Reserve</button>
+            <button onclick="closeDetails()">Close</button>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+    <script>
+        // Load books on page load
+        window.onload = function() {
+            loadBooks();
+        };
+    </script>
+</body>
+</html>
